@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.5 — 2026-11-29
+
+- No upper limit on the NeoOrigins version any more: NeoOrigins 2.2.29 or newer is accepted, so a new NeoOrigins release no longer stops the game from starting. Tested up to 2.2.42.
+- The embedded Origin list is still based on 2.2.42. If a later NeoOrigins changes its main Origin list, Origins it adds may not show until this add-on is updated.
+- No code changes; the Fabric Jar is only rebuilt with the new version number.
+
 ## 1.3.4 — 2026-11-27
 
 - Supports **NeoOrigins 2.2.33 – 2.2.42** (2.2.29 – 2.2.32 still work). With these NeoOrigins versions, 1.3.3 and older stopped the game from starting. Their main Origin list is unchanged, so the embedded Origin data is the same.

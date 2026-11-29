@@ -68,10 +68,10 @@ def validate_neoforge() -> None:
         assert meta["mods"][0]["version"] == VERSION
         dependencies = {entry["modId"]: entry for entry in meta["dependencies"]["super_pallet_towner"]}
         assert {"minecraft", "neoforge", "cobblemon", "neoorigins"} == set(dependencies)
-        # Since 1.2.0 NeoOrigins is optional, but its tested version range is still enforced when present.
+        # Since 1.2.0 NeoOrigins is optional. Since 1.3.5 only its minimum version is enforced when present.
         assert all(dependencies[m]["type"] == "required" for m in ("minecraft", "neoforge", "cobblemon"))
         assert dependencies["neoorigins"]["type"] == "optional"
-        assert dependencies["neoorigins"]["versionRange"].startswith("[2.2.29,")
+        assert dependencies["neoorigins"]["versionRange"] == "[2.2.29,)"
 
 
 def validate_fabric() -> None:
@@ -122,7 +122,7 @@ def main() -> None:
 - Unit tests: {tests} passed, 0 failed.
 - NeoForge Jar SHA-256: `{sha256(NEO_JAR)}`.
 - Fabric Jar SHA-256: `{sha256(FABRIC_JAR)}`.
-- NeoForge: the NeoOrigins primary layer, the Super Pallet Towner Origin and five power descriptions; NeoOrigins is optional (2.2.29 – 2.2.42 when installed). No Dragonborn suborigin layer or `dragonborn_path` payload.
+- NeoForge: the NeoOrigins primary layer, the Super Pallet Towner Origin and five power descriptions; NeoOrigins is optional (2.2.29 or newer when installed; tested up to 2.2.42). No Dragonborn suborigin layer or `dragonborn_path` payload.
 - Fabric: no NeoForge or NeoOrigins classes or Origin data; requires Fabric API and Cobblemon 1.8.1+.
 - Both: Japanese and English language entries, the resonance data and an MIT LICENSE.
 """

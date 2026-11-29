@@ -8,7 +8,7 @@
 - **With NeoOrigins (NeoForge):** it becomes the Super Pallet Towner Origin, replacing NeoOrigins' Monster Tamer. Players who choose it get the abilities.
 - **Fabric:** a Fabric edition is available too. It works like the NeoForge edition without NeoOrigins: every player gets the abilities.
 
-Minecraft 1.21.1 / NeoForge or Fabric · Version 1.3.4 · [日本語の説明はこちら](README_JA.md)
+Minecraft 1.21.1 / NeoForge or Fabric · Version 1.3.5 · [日本語の説明はこちら](README_JA.md)
 
 ![Pikachu, Charmander and Squirtle out on a beach, with Fire, Water and Electric resonating in the HUD](docs/images/gameplay.png)
 
@@ -91,17 +91,17 @@ Install on both client and server. Use the Jar for your loader.
 
 | | NeoForge edition | Fabric edition |
 |---|---|---|
-| Jar | `super_pallet_towner-neoforge-1.3.4.jar` | `super_pallet_towner-fabric-1.3.4.jar` |
+| Jar | `super_pallet_towner-neoforge-1.3.5.jar` | `super_pallet_towner-fabric-1.3.5.jar` |
 | Loader (Minecraft 1.21.1) | NeoForge 21.1.251 or newer 21.1.x | Fabric Loader 0.17.2 or newer + Fabric API 0.116.6 or newer |
 | Cobblemon | 1.8.1 – 1.8.4 (NeoForge) | 1.8.1 – 1.8.4 (Fabric) |
-| NeoOrigins | optional, 2.2.29 – 2.2.42 | not available |
+| NeoOrigins | optional, 2.2.29 or newer (tested up to 2.2.42) | not available |
 
-On NeoForge, Kotlin for Forge is required by Cobblemon. If you install NeoOrigins, it must be one of the tested versions above, because this add-on replaces its main Origin list.
+On NeoForge, Kotlin for Forge is required by Cobblemon. If you install NeoOrigins, it must be 2.2.29 or newer. This add-on replaces NeoOrigins' main Origin list with one based on 2.2.42. If a newer NeoOrigins changes that list, Origins it adds may not show until this add-on is updated.
 
 ## Installation
 
 1. Back up your world.
-2. Download the Jar for your loader (`super_pallet_towner-neoforge-1.3.4.jar` or `super_pallet_towner-fabric-1.3.4.jar`) from [Releases](https://github.com/ghasindusk/SuperPalletTowner-Standalone/releases) and put it in `mods`.
+2. Download the Jar for your loader (`super_pallet_towner-neoforge-1.3.5.jar` or `super_pallet_towner-fabric-1.3.5.jar`) from [Releases](https://github.com/ghasindusk/SuperPalletTowner-Standalone/releases) and put it in `mods`.
 3. Press **Y** (Open Pokémon Affinity) to choose your types. You can change the key in Controls.
 4. With NeoOrigins only: choose **Super Pallet Towner** on the Origin screen. Players who chose Monster Tamer are moved to Super Pallet Towner automatically.
 
@@ -124,6 +124,7 @@ The Origin data is inside the Jar, so no separate data pack is needed. This add-
 - 1.2.0 without NeoOrigins (NeoForge, Cobblemon, Kotlin for Forge only): the dedicated server starts and stops with no errors, and in game the Pokémon Affinity screen opens, resonance slots become active and the HUD shows.
 - 1.2.0 with NeoOrigins 2.2.30: the dedicated server starts with no errors and loads the Origin.
 - Tested on a dedicated server (the server crash from versions before 1.1.1 remains fixed).
+- 1.3.5 (no upper limit on the NeoOrigins version) with Cobblemon 1.8.4 and NeoOrigins 2.2.42: dedicated servers start on Fabric and NeoForge (with and without NeoOrigins) with no errors from this mod. Not yet tested with any NeoOrigins newer than 2.2.42.
 - 1.3.4 with Cobblemon 1.8.4 and NeoOrigins 2.2.42: dedicated servers start on Fabric and NeoForge (with and without NeoOrigins) with no errors from this mod. In game with NeoOrigins 2.2.42, a player who already had the Origin and saved types gets Steel and Rock on joining. 1.3.3 does not start with NeoOrigins 2.2.42.
 - 1.3.3 with Cobblemon 1.8.4 and NeoOrigins 2.2.32: dedicated servers start on Fabric and NeoForge (with and without NeoOrigins) with no errors from this mod. In game, a player who already had the Origin and saved types gets their resonance effects on joining: Steel and Rock on NeoForge with NeoOrigins, Normal on Fabric. 1.3.2 does not start with NeoOrigins 2.2.32.
 - 1.3.1 with Cobblemon 1.8.3: dedicated servers start on Fabric and NeoForge (with and without NeoOrigins) exactly as with 1.8.2. In game on both loaders: the Pokémon Affinity screen opens with Y, saved types stay active, and Fire blocks fire damage; on Fabric also Normal's movement speed, Fairy's shorter Poison and the type-icon halo in Cobblemon's summary screen.
